@@ -1,0 +1,12 @@
+{
+    "manifest_version":3,
+    "name":"my-Nodepad",
+    "version":"2.0",
+    "description":"A simple nodepad",
+    "action":{
+        "default_popup":"notes.html"
+    },
+    "permissions": ["storage"]
+    
+   
+}
